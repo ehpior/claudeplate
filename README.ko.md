@@ -12,6 +12,7 @@ npx degit ehpior/claudeplate/commands ~/.claude/commands
 
 # 특정 카테고리만 설치
 npx degit ehpior/claudeplate/commands/cp ~/.claude/commands/cp
+npx degit ehpior/claudeplate/commands/for ~/.claude/commands/for
 
 # 프로젝트 디렉토리에 설치
 npx degit ehpior/claudeplate/commands .claude/commands
@@ -19,14 +20,17 @@ npx degit ehpior/claudeplate/commands .claude/commands
 
 ## 사용 가능한 명령어
 
-| 명령어 | 설명 |
-|--------|------|
-| `/cp` | 통합 응답 제어 (`-v` 상세도, `-s` 규모, `-nc` 코드 금지) |
-| `/cp:verbose` | 응답 상세도 조절 (1-5) |
-| `/cp:scale` | 구현 복잡도 조절 (1-5) |
-| `/cp:nocode` | 코드 없이 개념만 설명 |
+| 카테고리 | 명령어 | 설명 |
+|----------|--------|------|
+| `cp` | `/cp` | 통합 응답 제어 (`-v`, `-s`, `-nc`) |
+| | `/cp:verbose` | 응답 상세도 조절 (1-5) |
+| | `/cp:scale` | 구현 복잡도 조절 (1-5) |
+| | `/cp:nocode` | 코드 없이 개념만 설명 |
+| `for` | `/for` | 청자 역할에 맞춘 응답 최적화 |
 
-### 사용 예시
+## 사용 예시
+
+### /cp - 응답 제어
 
 ```
 /cp -v 1 NestJS란?                # 간단한 답변
@@ -34,13 +38,15 @@ npx degit ehpior/claudeplate/commands .claude/commands
 /cp -nc DI 패턴 설명해줘          # 개념만, 코드 없이
 ```
 
-### 옵션 참조
+### /for - 청자 맞춤
 
-| 옵션 | 값 | 설명 |
-|------|-----|------|
-| `-v`, `--verbose` | 1-5 | 1: 최소, 5: 완전 분석 |
-| `-s`, `--scale` | 1-5 | 1: PoC/스크립트, 5: 프로덕션 수준 |
-| `-nc`, `--nocode` | - | 코드 블록 비활성화 |
+```
+/for designer API 지연 이슈 설명해줘
+/for ceo 이번 리팩토링 필요성 설명해줘
+/for pm 배포 지연 사유 설명해줘
+/for junior useEffect 설명해줘
+/for backend-senior DB 최적화 옵션들 정리해줘
+```
 
 ## 라이센스
 

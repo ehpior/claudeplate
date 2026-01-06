@@ -12,6 +12,7 @@ npx degit ehpior/claudeplate/commands ~/.claude/commands
 
 # Specific category only
 npx degit ehpior/claudeplate/commands/cp ~/.claude/commands/cp
+npx degit ehpior/claudeplate/commands/for ~/.claude/commands/for
 
 # To project directory
 npx degit ehpior/claudeplate/commands .claude/commands
@@ -19,14 +20,17 @@ npx degit ehpior/claudeplate/commands .claude/commands
 
 ## Available Commands
 
-| Command | Description |
-|---------|-------------|
-| `/cp` | Unified response control (`-v` verbosity, `-s` scale, `-nc` no-code) |
-| `/cp:verbose` | Adjust response detail level (1-5) |
-| `/cp:scale` | Control implementation complexity (1-5) |
-| `/cp:nocode` | Explain concepts without code blocks |
+| Category | Command | Description |
+|----------|---------|-------------|
+| `cp` | `/cp` | Unified response control (`-v`, `-s`, `-nc`) |
+| | `/cp:verbose` | Adjust response detail level (1-5) |
+| | `/cp:scale` | Control implementation complexity (1-5) |
+| | `/cp:nocode` | Explain concepts without code blocks |
+| `for` | `/for` | Audience-optimized response by role |
 
-### Usage Examples
+## Usage Examples
+
+### /cp - Response Control
 
 ```
 /cp -v 1 What is NestJS?          # Brief answer
@@ -34,13 +38,15 @@ npx degit ehpior/claudeplate/commands .claude/commands
 /cp -nc Explain DI pattern        # Concept only, no code
 ```
 
-### Option Reference
+### /for - Audience Optimization
 
-| Option | Values | Description |
-|--------|--------|-------------|
-| `-v`, `--verbose` | 1-5 | 1: minimal, 5: comprehensive |
-| `-s`, `--scale` | 1-5 | 1: PoC/script, 5: production-ready |
-| `-nc`, `--nocode` | - | Disable code blocks |
+```
+/for designer API delay issue
+/for ceo Why we need this refactoring
+/for pm Deployment delay reason
+/for junior Explain useEffect
+/for backend-senior Database optimization options
+```
 
 ## License
 
