@@ -4,18 +4,17 @@ Ready-to-use templates for Claude Code CLI.
 
 [한국어](README.ko.md)
 
-## Quick Install
-
-### Linux / macOS
+## Install
 
 ```bash
-curl -sL https://raw.githubusercontent.com/ehpior/claudeplate/main/install.sh | bash
-```
+# All commands (to home directory)
+npx degit ehpior/claudeplate/commands ~/.claude/commands
 
-### Windows (PowerShell)
+# Specific category only
+npx degit ehpior/claudeplate/commands/cp ~/.claude/commands/cp
 
-```powershell
-irm https://raw.githubusercontent.com/ehpior/claudeplate/main/install.ps1 | iex
+# To project directory
+npx degit ehpior/claudeplate/commands .claude/commands
 ```
 
 ## Available Commands
@@ -42,13 +41,6 @@ irm https://raw.githubusercontent.com/ehpior/claudeplate/main/install.ps1 | iex
 | `-v`, `--verbose` | 1-5 | 1: minimal, 5: comprehensive |
 | `-s`, `--scale` | 1-5 | 1: PoC/script, 5: production-ready |
 | `-nc`, `--nocode` | - | Disable code blocks |
-
-## Manual Installation
-
-```bash
-git clone https://github.com/ehpior/claudeplate.git
-cp -r claudeplate/commands/* ~/.claude/commands/
-```
 
 ## License
 

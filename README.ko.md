@@ -4,18 +4,17 @@ Claude Code CLI를 위한 템플릿 모음.
 
 [English](README.md)
 
-## 빠른 설치
-
-### Linux / macOS
+## 설치
 
 ```bash
-curl -sL https://raw.githubusercontent.com/ehpior/claudeplate/main/install.sh | bash
-```
+# 전체 commands 설치 (홈 디렉토리)
+npx degit ehpior/claudeplate/commands ~/.claude/commands
 
-### Windows (PowerShell)
+# 특정 카테고리만 설치
+npx degit ehpior/claudeplate/commands/cp ~/.claude/commands/cp
 
-```powershell
-irm https://raw.githubusercontent.com/ehpior/claudeplate/main/install.ps1 | iex
+# 프로젝트 디렉토리에 설치
+npx degit ehpior/claudeplate/commands .claude/commands
 ```
 
 ## 사용 가능한 명령어
@@ -42,13 +41,6 @@ irm https://raw.githubusercontent.com/ehpior/claudeplate/main/install.ps1 | iex
 | `-v`, `--verbose` | 1-5 | 1: 최소, 5: 완전 분석 |
 | `-s`, `--scale` | 1-5 | 1: PoC/스크립트, 5: 프로덕션 수준 |
 | `-nc`, `--nocode` | - | 코드 블록 비활성화 |
-
-## 수동 설치
-
-```bash
-git clone https://github.com/ehpior/claudeplate.git
-cp -r claudeplate/commands/* ~/.claude/commands/
-```
 
 ## 라이센스
 
